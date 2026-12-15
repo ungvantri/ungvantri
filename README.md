@@ -107,14 +107,18 @@ I'm a **Software Engineering at HCMC University of Technology and Engineering (H
 ### 🍔 [Crave](https://github.com/nguyenvinhz/Servlet_Project_Crave) — Online Food Ordering Platform
 *Team of 4 · Cart & Promotion Module Owner · Oct 2026 – Nov 2026*
 
+A server-rendered food ordering platform where I owned the **cart and promotion flow** from database to UI.
+
 `Java 17` `Jakarta Servlet/JSP` `JPA/Hibernate` `MySQL 8.4` `Tomcat 10` `GitHub Actions` `AWS EC2`
 
-- 🧱 Owned the **cart and voucher module end to end**: JPA entities, DAOs, services, servlets, validators and the JSP/JavaScript UI for cart, voucher and checkout handoff.
-- 🏷️ Built **promotion rules**: percentage discounts with caps, fixed discounts, minimum order values, validity windows and status checks, with a Java fallback when the MySQL stored procedure is unavailable.
-- 🔐 Protected cart integrity under concurrency using **pessimistic locking**; merged duplicate items with identical option sets and validated option ownership and availability on every update.
-- 📐 Defined shared **API response and error-code conventions** for the team.
-- ✅ Wrote unit and MySQL integration tests; the project passes **460+ automated tests** plus browser smoke tests in CI before deploying to AWS EC2.
-- 🤝 Collaborated via Git feature branches and pull requests, resolving merge conflicts and reviewing teammates' code.
+| Area | Highlights |
+|------|-----------|
+| 🧱 **Ownership** | Built the cart and voucher module end to end: JPA entities, DAOs, services, servlets, validators and the JSP/JavaScript UI for cart, voucher and checkout handoff |
+| 🏷️ **Promotions** | Percentage discounts with caps, fixed discounts, minimum order values, validity windows and status checks; Java fallback when the MySQL stored procedure is unavailable |
+| 🔐 **Concurrency** | Pessimistic locking to protect cart integrity; merges duplicate items with identical option sets and validates option ownership and availability on every update |
+| 📐 **Architecture** | Defined shared API response and error-code conventions; contributed to simplifying the backend into a Servlet/JSP form-based architecture |
+| ✅ **Testing** | Unit and MySQL integration tests for cart, promotion and checkout flows; **460+ automated tests** plus browser smoke tests run in CI before AWS EC2 deployment |
+| 🤝 **Teamwork** | Git feature branches and pull requests, resolving merge conflicts and reviewing teammates' code |
 
 ---
 
