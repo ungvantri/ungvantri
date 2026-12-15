@@ -91,16 +91,16 @@ I'm a **Software Engineering at HCMC University of Technology and Engineering (H
 
 `Java 21` `Spring Boot 4` `MySQL` `Redis` `Elasticsearch 9` `Kafka` `Debezium` `Docker` `AWS EC2`
 
-| Area | Highlights |
+| Area&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Highlights |
 |------|-----------|
-| 🔒 **Concurrency** | Prevents double-booking with Redis atomic locking (`SETNX`, 15-min TTL) and all-or-nothing rollback; seats auto-released on payment timeout via a Redis key-expiration listener |
-| ⚡ **Real-time** | Live seat map with WebSocket/STOMP, broadcasting seat-status changes to everyone viewing the same showtime |
-| 🔍 **Search** | Vietnamese full-text search in Elasticsearch with a custom accent-insensitive analyzer, fuzzy matching and weighted fields |
-| 🔁 **Data consistency** | MySQL ↔ Elasticsearch sync via Transactional Outbox + Debezium CDC on a 3-broker Kafka cluster, with non-blocking retries and retryable / non-retryable error separation |
-| 💳 **Payments** | VNPay integration with HMAC-SHA512 signature verification, idempotent callbacks and refunds |
-| 🛡️ **Security** | Stateless JWT, role-based access (`ADMIN`, `STAFF`, `CUSTOMER`), per-IP rate limiting with Bucket4j, async email with Resilience4j retry |
-| 🚢 **DevOps** | Docker Compose stack, GitHub Actions CI/CD to AWS EC2 with health checks and automatic rollback to the last known-good image |
-| ✅ **Testing** | 60+ unit and integration tests with JUnit 5, Mockito and Testcontainers (MySQL) |
+| 🔒&nbsp;**Concurrency** | Prevents double-booking with Redis atomic locking (`SETNX`, 15-min TTL) and all-or-nothing rollback; seats auto-released on payment timeout via a Redis key-expiration listener |
+| ⚡&nbsp;**Real-time** | Live seat map with WebSocket/STOMP, broadcasting seat-status changes to everyone viewing the same showtime |
+| 🔍&nbsp;**Search** | Vietnamese full-text search in Elasticsearch with a custom accent-insensitive analyzer, fuzzy matching and weighted fields |
+| 🔁&nbsp;**Consistency** | MySQL ↔ Elasticsearch sync via Transactional Outbox + Debezium CDC on a 3-broker Kafka cluster, with non-blocking retries and retryable / non-retryable error separation |
+| 💳&nbsp;**Payments** | VNPay integration with HMAC-SHA512 signature verification, idempotent callbacks and refunds |
+| 🛡️&nbsp;**Security** | Stateless JWT, role-based access (`ADMIN`, `STAFF`, `CUSTOMER`), per-IP rate limiting with Bucket4j, async email with Resilience4j retry |
+| 🚢&nbsp;**DevOps** | Docker Compose stack, GitHub Actions CI/CD to AWS EC2 with health checks and automatic rollback to the last known-good image |
+| ✅&nbsp;**Testing** | 60+ unit and integration tests with JUnit 5, Mockito and Testcontainers (MySQL) |
 
 <br/>
 
@@ -109,14 +109,14 @@ I'm a **Software Engineering at HCMC University of Technology and Engineering (H
 
 `Java 17` `Jakarta Servlet/JSP` `JPA/Hibernate` `MySQL 8.4` `Tomcat 10` `GitHub Actions` `AWS EC2`
 
-| Area | Highlights |
+| Area&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Highlights |
 |------|-----------|
-| 🧱 **Ownership** | Built the cart and voucher module end to end: JPA entities, DAOs, services, servlets, validators and the JSP/JavaScript UI for cart, voucher and checkout handoff |
-| 🏷️ **Promotions** | Percentage discounts with caps, fixed discounts, minimum order values, validity windows and status checks; Java fallback when the MySQL stored procedure is unavailable |
-| 🔐 **Concurrency** | Pessimistic locking to protect cart integrity; merges duplicate items with identical option sets and validates option ownership and availability on every update |
-| 📐 **Architecture** | Defined shared API response and error-code conventions; contributed to simplifying the backend into a Servlet/JSP form-based architecture |
-| ✅ **Testing** | Unit and MySQL integration tests for cart, promotion and checkout flows; **460+ automated tests** plus browser smoke tests run in CI before AWS EC2 deployment |
-| 🤝 **Teamwork** | Git feature branches and pull requests, resolving merge conflicts and reviewing teammates' code |
+| 🧱&nbsp;**Ownership** | Built the cart and voucher module end to end: JPA entities, DAOs, services, servlets, validators and the JSP/JavaScript UI for cart, voucher and checkout handoff |
+| 🏷️&nbsp;**Promotions** | Percentage discounts with caps, fixed discounts, minimum order values, validity windows and status checks; Java fallback when the MySQL stored procedure is unavailable |
+| 🔐&nbsp;**Concurrency** | Pessimistic locking to protect cart integrity; merges duplicate items with identical option sets and validates option ownership and availability on every update |
+| 📐&nbsp;**Architecture** | Defined shared API response and error-code conventions; contributed to simplifying the backend into a Servlet/JSP form-based architecture |
+| ✅&nbsp;**Testing** | Unit and MySQL integration tests for cart, promotion and checkout flows; **460+ automated tests** plus browser smoke tests run in CI before AWS EC2 deployment |
+| 🤝&nbsp;**Teamwork** | Git feature branches and pull requests, resolving merge conflicts and reviewing teammates' code |
 
 ---
 
