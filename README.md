@@ -17,7 +17,6 @@
 <p>
   <a href="mailto:ungvantri91@gmail.com"><img src="https://img.shields.io/badge/Email-ungvantri91@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
   <img src="https://img.shields.io/badge/Location-Ho%20Chi%20Minh%20City%2C%20Vietnam-0A66C2?style=flat-square&logo=googlemaps&logoColor=white" alt="Location"/>
-  <img src="https://img.shields.io/badge/Open%20to-Internships%20%26%20Junior%20roles-2EA44F?style=flat-square" alt="Open to work"/>
 </p>
 
 </div>
