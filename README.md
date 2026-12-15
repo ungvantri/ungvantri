@@ -2,7 +2,7 @@
 
 # 👋 Hi, I'm Trí — Ung Văn Trí
 
-### Software Engineering Student · Java Backend Developer
+### Software Engineering
 
 *Building reliable, scalable and maintainable applications.*
 
@@ -26,12 +26,11 @@
 
 ## 🧑‍💻 About Me
 
-I'm a **Software Engineering student at HCMC University of Technology and Engineering (HCMUTE)** with a strong foundation in **Java and backend development**. I enjoy designing systems that stay correct under concurrency, recover gracefully from failure, and are easy to maintain.
+I'm a **Software Engineering at HCMC University of Technology and Engineering (HCMUTE)** with a strong foundation in **Java and backend development**. I enjoy designing systems that stay correct and are easy to maintain.
 
-- 🎓 **Education:** B.Eng. in Software Engineering, HCMUTE (2024 – 2028, expected) · **GPA 3.54 / 4.00**
+- 🎓 **Education:** Software Engineering, HCMUTE (2024 – 2028, expected) · **GPA 3.54 / 4.00**
 - 🌐 **English:** TOEIC **835 / 990**
-- 🔭 **Focus:** backend architecture, database management, event-driven systems, software testing
-- 🌱 **Currently strengthening:** distributed systems, CI/CD, cloud infrastructure (Kubernetes, Terraform)
+- 🔭 **Focus:** backend architecture, database management, system design, software testing
 - 🎯 **Goal:** join a professional engineering team, sharpen my problem-solving skills and grow as a Software Engineer
 
 ---
@@ -106,25 +105,6 @@ A full-stack booking platform focused on **correctness under concurrency** and *
 | 🚢 **DevOps** | Docker Compose stack, GitHub Actions CI/CD to AWS EC2 with health checks and automatic rollback to the last known-good image |
 | ✅ **Testing** | 60+ unit and integration tests with JUnit 5, Mockito and Testcontainers (MySQL) |
 
-<details>
-<summary><b>🧩 Architecture overview (click to expand)</b></summary>
-
-```mermaid
-flowchart LR
-    U[Client / React] -->|REST + JWT| API[Spring Boot API]
-    U <-->|WebSocket / STOMP| API
-    API -->|SETNX seat lock| R[(Redis)]
-    API --> DB[(MySQL)]
-    DB -->|Outbox table| D[Debezium CDC]
-    D --> K{{Kafka cluster<br/>3 brokers}}
-    K --> C[Consumer]
-    C --> ES[(Elasticsearch)]
-    API -->|Search| ES
-    API -->|Payment| V[VNPay]
-```
-
-</details>
-
 <br/>
 
 ### 🍔 [Crave](https://github.com/nguyenvinhz/Servlet_Project_Crave) — Online Food Ordering Platform
@@ -167,8 +147,6 @@ I'm open to **internship and junior backend opportunities** where I can work wit
 
 <br/>
 
-*⭐ If you like my projects, feel free to give them a star!*
-
-![Profile views](https://komarev.com/ghpvc/?username=ungvantri&label=Profile%20views&color=0e75b6&style=flat-square)
+*⭐ Thanks for stopping by!*
 
 </div>
