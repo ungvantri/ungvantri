@@ -107,8 +107,6 @@ I'm a **Software Engineering at HCMC University of Technology and Engineering (H
 ### 🍔 [Crave](https://github.com/nguyenvinhz/Servlet_Project_Crave) — Online Food Ordering Platform
 *Team of 4 · Cart & Promotion Module Owner · Oct 2026 – Nov 2026*
 
-A server-rendered food ordering platform where I owned the **cart and promotion flow** from database to UI.
-
 `Java 17` `Jakarta Servlet/JSP` `JPA/Hibernate` `MySQL 8.4` `Tomcat 10` `GitHub Actions` `AWS EC2`
 
 | Area | Highlights |
@@ -134,10 +132,6 @@ A server-rendered food ordering platform where I owned the **cart and promotion 
 </div>
 
 ---
-
-## 🎯 What I'm Looking For
-
-I'm open to **internship and junior backend opportunities** where I can work with Java / Spring, learn from experienced engineers, and contribute to production-grade systems.
 
 ## 📫 Let's Connect
 
