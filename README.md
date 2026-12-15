@@ -89,8 +89,6 @@ I'm a **Software Engineering at HCMC University of Technology and Engineering (H
 ### 🎬 [CineBook](https://github.com/ungvantri/booking-film) — Online Cinema Ticket Booking Platform
 *Solo project · Oct 2026 – Dec 2026*
 
-A full-stack booking platform focused on **correctness under concurrency** and **reliable data pipelines**.
-
 `Java 21` `Spring Boot 4` `MySQL` `Redis` `Elasticsearch 9` `Kafka` `Debezium` `Docker` `AWS EC2`
 
 | Area | Highlights |
