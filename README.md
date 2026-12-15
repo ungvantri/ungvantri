@@ -1,87 +1,174 @@
-<h1 align="center">Hi, I'm Ung Văn Trí 👋</h1>
+<div align="center">
 
-<h3 align="center">Java Backend | Software Engineering student @ HCMUTE</h3>
+# 👋 Hi, I'm Trí — Ung Văn Trí
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Java-21-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+### Software Engineering Student · Java Backend Developer
+
+*Building reliable, scalable and maintainable applications.*
+
+<p>
+  <img src="https://img.shields.io/badge/Java-17%20%7C%2021-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
+  <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot"/>
+  <img src="https://img.shields.io/badge/Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white" alt="Kafka"/>
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis"/>
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white" alt="AWS"/>
 </p>
 
-<p align="center">
-  📍 Ho Chi Minh City, Vietnam &nbsp;|&nbsp;
-  📧 <a href="mailto:ungvantri91@gmail.com">ungvantri91@gmail.com</a> &nbsp;|&nbsp;
+<p>
+  <a href="mailto:ungvantri91@gmail.com"><img src="https://img.shields.io/badge/Email-ungvantri91@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
+  <img src="https://img.shields.io/badge/Location-Ho%20Chi%20Minh%20City%2C%20Vietnam-0A66C2?style=flat-square&logo=googlemaps&logoColor=white" alt="Location"/>
+  <img src="https://img.shields.io/badge/Open%20to-Internships%20%26%20Junior%20roles-2EA44F?style=flat-square" alt="Open to work"/>
 </p>
+
+</div>
 
 ---
 
-## 👨‍💻 About Me
+## 🧑‍💻 About Me
 
-- 🎓 Software Engineering student at Ho Chi Minh City University of Technology and Engineering (HCMUTE)
-- ☕ Focused on **Java & Spring Boot** backend development
-- 🔧 Hands-on with RESTful APIs, concurrency control, stateless authentication, Redis caching, payment integration, and automated testing
-- 🌱 Deepening my **system design** fundamentals
-- 💡 Interested in building reliable, scalable backend systems
+I'm a **Software Engineering student at HCMC University of Technology and Engineering (HCMUTE)** with a strong foundation in **Java and backend development**. I enjoy designing systems that stay correct under concurrency, recover gracefully from failure, and are easy to maintain.
+
+- 🎓 **Education:** B.Eng. in Software Engineering, HCMUTE (2024 – 2028, expected) · **GPA 3.54 / 4.00**
+- 🌐 **English:** TOEIC **835 / 990**
+- 🔭 **Focus:** backend architecture, database management, event-driven systems, software testing
+- 🌱 **Currently strengthening:** distributed systems, CI/CD, cloud infrastructure (Kubernetes, Terraform)
+- 🎯 **Goal:** join a professional engineering team, sharpen my problem-solving skills and grow as a Software Engineer
 
 ---
 
 ## 🛠️ Tech Stack
 
-| Category | Technologies |
-|---|---|
-| **Languages** | ![Java](https://img.shields.io/badge/Java_21-ED8B00?logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?logo=mysql&logoColor=white) |
-| **Backend** | ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?logo=springboot&logoColor=white) ![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?logo=springsecurity&logoColor=white) ![Hibernate](https://img.shields.io/badge/Hibernate-59666C?logo=hibernate&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-000000?logo=jsonwebtokens&logoColor=white) |
-| **Database & Caching** | ![MySQL](https://img.shields.io/badge/MySQL_8-4479A1?logo=mysql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis_7-DC382D?logo=redis&logoColor=white)|
-| **Testing** | ![JUnit5](https://img.shields.io/badge/JUnit_5-25A162?logo=junit5&logoColor=white)|
-| **DevOps & Tools** | ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white) ![AWS](https://img.shields.io/badge/AWS_EC2-FF9900?logo=amazonaws&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?logo=postman&logoColor=white) |
-| **Frontend** | ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white) ![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black) |
+**Languages**
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+
+**Backend**
+
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![Spring Security](https://img.shields.io/badge/Spring%20Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white)
+![Spring Data JPA](https://img.shields.io/badge/Spring%20Data%20JPA-6DB33F?style=flat-square&logo=spring&logoColor=white)
+![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=flat-square&logo=hibernate&logoColor=white)
+![Jakarta EE](https://img.shields.io/badge/Jakarta%20Servlet%2FJSP-F89820?style=flat-square&logo=jakartaee&logoColor=white)
+![WebSocket](https://img.shields.io/badge/WebSocket%2FSTOMP-010101?style=flat-square&logo=socketdotio&logoColor=white)
+
+**Frontend**
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+
+**Databases & Messaging**
+
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=flat-square&logo=elasticsearch&logoColor=white)
+![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
+![Debezium](https://img.shields.io/badge/Debezium%20CDC-FF6600?style=flat-square&logo=debezium&logoColor=white)
+
+**DevOps & Tools**
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Swagger](https://img.shields.io/badge/Swagger%2FOpenAPI-85EA2D?style=flat-square&logo=swagger&logoColor=black)
+
+**Testing**
+
+![JUnit 5](https://img.shields.io/badge/JUnit%205-25A162?style=flat-square&logo=junit5&logoColor=white)
+![Mockito](https://img.shields.io/badge/Mockito-78A641?style=flat-square)
+![Testcontainers](https://img.shields.io/badge/Testcontainers-9B1C7A?style=flat-square&logo=testcontainers&logoColor=white)
 
 ---
 
 ## 🚀 Featured Projects
 
-### 🎬 [CineBook — Cinema Ticket Booking System](https://github.com/ungvantri/booking-film)
-*Aug 2026 – Oct 2026 · Backend Developer*
+### 🎬 [CineBook](https://github.com/ungvantri/booking-film) — Online Cinema Ticket Booking Platform
+*Solo project · Oct 2026 – Dec 2026*
 
-`Java 21` `Spring Boot 4` `MySQL 8` `Redis 7` `Docker`
+A full-stack booking platform focused on **correctness under concurrency** and **reliable data pipelines**.
 
-- Designed a booking backend with **11 REST controllers** and **12 JPA entities**, using layered architecture, MapStruct DTO mapping, and Jakarta Bean Validation.
-- **Prevented double-booking** with Redis `SETNX` seat locks (15-minute TTL), all-or-nothing lock acquisition, and rollback when any requested seat was already held; used Redis key-expiry events to expire unpaid bookings and release promotion usage.
-- Implemented **stateless JWT authentication** and **RBAC** (ADMIN / STAFF / CUSTOMER) with Spring Security, OAuth2 Resource Server, BCrypt, and access/refresh tokens.
-- Integrated **VNPay** with HMAC-SHA512 signature verification, callbacks, and refunds; added state validation to prevent duplicate payment, cancellation, and refund processing.
-- Added **Bucket4j rate limiting** (15 req/min for auth, 60 for general endpoints) with HTTP 429 + `Retry-After`, and Redis caching via `@Cacheable` / `@CacheEvict`.
-- Implemented async booking emails with `@Async` and Resilience4j retries, real-time seat updates via WebSocket/STOMP, and Cloudinary poster uploads.
-- Wrote **60+ unit/integration tests** (JUnit 5, Mockito, Testcontainers with MySQL); containerized with a multi-stage Dockerfile + Docker Compose health checks; automated build/test/deploy with **GitHub Actions**.
+`Java 21` `Spring Boot 4` `MySQL` `Redis` `Elasticsearch 9` `Kafka` `Debezium` `Docker` `AWS EC2`
+
+| Area | Highlights |
+|------|-----------|
+| 🔒 **Concurrency** | Prevents double-booking with Redis atomic locking (`SETNX`, 15-min TTL) and all-or-nothing rollback; seats auto-released on payment timeout via a Redis key-expiration listener |
+| ⚡ **Real-time** | Live seat map with WebSocket/STOMP, broadcasting seat-status changes to everyone viewing the same showtime |
+| 🔍 **Search** | Vietnamese full-text search in Elasticsearch with a custom accent-insensitive analyzer, fuzzy matching and weighted fields |
+| 🔁 **Data consistency** | MySQL ↔ Elasticsearch sync via Transactional Outbox + Debezium CDC on a 3-broker Kafka cluster, with non-blocking retries and retryable / non-retryable error separation |
+| 💳 **Payments** | VNPay integration with HMAC-SHA512 signature verification, idempotent callbacks and refunds |
+| 🛡️ **Security** | Stateless JWT, role-based access (`ADMIN`, `STAFF`, `CUSTOMER`), per-IP rate limiting with Bucket4j, async email with Resilience4j retry |
+| 🚢 **DevOps** | Docker Compose stack, GitHub Actions CI/CD to AWS EC2 with health checks and automatic rollback to the last known-good image |
+| ✅ **Testing** | 60+ unit and integration tests with JUnit 5, Mockito and Testcontainers (MySQL) |
+
+<details>
+<summary><b>🧩 Architecture overview (click to expand)</b></summary>
+
+```mermaid
+flowchart LR
+    U[Client / React] -->|REST + JWT| API[Spring Boot API]
+    U <-->|WebSocket / STOMP| API
+    API -->|SETNX seat lock| R[(Redis)]
+    API --> DB[(MySQL)]
+    DB -->|Outbox table| D[Debezium CDC]
+    D --> K{{Kafka cluster<br/>3 brokers}}
+    K --> C[Consumer]
+    C --> ES[(Elasticsearch)]
+    API -->|Search| ES
+    API -->|Payment| V[VNPay]
+```
+
+</details>
+
+<br/>
+
+### 🍔 [Crave](https://github.com/nguyenvinhz/Servlet_Project_Crave) — Online Food Ordering Platform
+*Team of 4 · Cart & Promotion Module Owner · Oct 2026 – Nov 2026*
+
+`Java 17` `Jakarta Servlet/JSP` `JPA/Hibernate` `MySQL 8.4` `Tomcat 10` `GitHub Actions` `AWS EC2`
+
+- 🧱 Owned the **cart and voucher module end to end**: JPA entities, DAOs, services, servlets, validators and the JSP/JavaScript UI for cart, voucher and checkout handoff.
+- 🏷️ Built **promotion rules**: percentage discounts with caps, fixed discounts, minimum order values, validity windows and status checks, with a Java fallback when the MySQL stored procedure is unavailable.
+- 🔐 Protected cart integrity under concurrency using **pessimistic locking**; merged duplicate items with identical option sets and validated option ownership and availability on every update.
+- 📐 Defined shared **API response and error-code conventions** for the team.
+- ✅ Wrote unit and MySQL integration tests; the project passes **460+ automated tests** plus browser smoke tests in CI before deploying to AWS EC2.
+- 🤝 Collaborated via Git feature branches and pull requests, resolving merge conflicts and reviewing teammates' code.
 
 ---
 
-### 🍔 [Crave — Online Food Ordering Platform](https://github.com/nguyenvinhz/Servlet_Project_Crave)
-*Oct 2026 · Backend Developer · Team of 3*
+## 📊 GitHub Stats
 
-`Java 17` `Jakarta Servlet/JSP` `Hibernate` `MySQL 8.4` `payOS`
+<div align="center">
 
-- Implemented a customizable cart with server-side option validation, duplicate-line merging, and **pessimistic locking** to keep quantities and totals consistent.
-- Built **voucher validation** at cart, checkout, and order creation, rechecking status, validity window, minimum order value, and maximum discount on the server.
-- Implemented delivery checkout using the **Haversine formula** within a 10 km service radius, tiered delivery fees, and a free-shipping threshold; integrated Leaflet maps and address search.
-- Contributed to **transactional order creation** with cart locking, server-side price recalculation, order/price snapshots, payment records, and status history in one transaction.
-- Collaborated via GitHub pull requests, JUnit 5/Mockito and MySQL integration tests, and a CI/CD pipeline deploying to **AWS EC2**.
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=ungvantri&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ungvantri&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
 
----
+<img src="https://streak-stats.demolab.com?user=ungvantri&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
 
-## 🏆 Honors & Awards
-
-- 🥉 **Bronze Medal** — National Student Mathematics Olympiad, Vietnam (2025)
-- 🎓 **Academic Encouragement Scholarship** — Semester 1, Academic Year 2024–2025, HCMUTE
+</div>
 
 ---
+
+## 🎯 What I'm Looking For
+
+I'm open to **internship and junior backend opportunities** where I can work with Java / Spring, learn from experienced engineers, and contribute to production-grade systems.
 
 ## 📫 Let's Connect
 
-<p align="center">
-  <a href="mailto:ungvantri91@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://github.com/ungvantri"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-</p>
+<div align="center">
 
-<p align="center"><i>Thanks for stopping by! If you're hiring a Java Backend, I'd love to hear from you. ⭐</i></p>
+[![Email](https://img.shields.io/badge/Email-ungvantri91@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ungvantri91@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-ungvantri-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ungvantri)
+
+<br/>
+
+*⭐ If you like my projects, feel free to give them a star!*
+
+![Profile views](https://komarev.com/ghpvc/?username=ungvantri&label=Profile%20views&color=0e75b6&style=flat-square)
+
+</div>
