@@ -7,11 +7,7 @@
 *Building reliable, scalable and maintainable applications.*
 
 <p>
-  <img src="https://img.shields.io/badge/Java-17%20%7C%2021-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
-  <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot"/>
-  <img src="https://img.shields.io/badge/Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white" alt="Kafka"/>
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis"/>
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white" alt="AWS"/>
+  <img src="https://skillicons.dev/icons?i=java,spring,kafka,redis,aws" alt="Java, Spring Boot, Kafka, Redis, AWS"/>
 </p>
 
 <p>
@@ -25,10 +21,8 @@
 
 ## 🧑‍💻 About Me
 
-I'm a **Software Engineering at HCMC University of Technology and Engineering (HCMUTE)** with a strong foundation in **Java and backend development**. I enjoy designing systems that stay correct and are easy to maintain.
+I'm a **Software Engineering student at HCMC University of Technology and Engineering (HCMUTE)** with a strong foundation in **Java and backend development**. I enjoy designing systems that stay correct and are easy to maintain.
 
-- 🎓 **Education:** Software Engineering, HCMUTE (2024 – 2028, expected) · **GPA 3.54 / 4.00**
-- 🌐 **English:** TOEIC **835 / 990**
 - 🔭 **Focus:** backend architecture, database management, system design, software testing
 - 🎯 **Goal:** join a professional engineering team, sharpen my problem-solving skills and grow as a Software Engineer
 
@@ -38,49 +32,40 @@ I'm a **Software Engineering at HCMC University of Technology and Engineering (H
 
 **Languages**
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+<img src="https://skillicons.dev/icons?i=java,js,ts" alt="Java, JavaScript, TypeScript"/>
+
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white)
 
 **Backend**
 
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![Spring Security](https://img.shields.io/badge/Spring%20Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white)
-![Spring Data JPA](https://img.shields.io/badge/Spring%20Data%20JPA-6DB33F?style=flat-square&logo=spring&logoColor=white)
-![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=flat-square&logo=hibernate&logoColor=white)
-![Jakarta EE](https://img.shields.io/badge/Jakarta%20Servlet%2FJSP-F89820?style=flat-square&logo=jakartaee&logoColor=white)
-![WebSocket](https://img.shields.io/badge/WebSocket%2FSTOMP-010101?style=flat-square&logo=socketdotio&logoColor=white)
+<img src="https://skillicons.dev/icons?i=spring,hibernate" alt="Spring, Hibernate"/>
+
+![Spring Security](https://img.shields.io/badge/Spring%20Security-6DB33F?style=flat&logo=springsecurity&logoColor=white)
+![Spring Data JPA](https://img.shields.io/badge/Spring%20Data%20JPA-6DB33F?style=flat&logo=spring&logoColor=white)
+![Jakarta EE](https://img.shields.io/badge/Jakarta%20Servlet%2FJSP-F89820?style=flat&logo=jakartaee&logoColor=white)
+![WebSocket](https://img.shields.io/badge/WebSocket%2FSTOMP-010101?style=flat&logo=socketdotio&logoColor=white)
 
 **Frontend**
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+<img src="https://skillicons.dev/icons?i=html,css,react" alt="HTML5, CSS3, React"/>
 
 **Databases & Messaging**
 
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=flat-square&logo=elasticsearch&logoColor=white)
-![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
-![Debezium](https://img.shields.io/badge/Debezium%20CDC-FF6600?style=flat-square&logo=debezium&logoColor=white)
+<img src="https://skillicons.dev/icons?i=mysql,redis,elasticsearch,kafka" alt="MySQL, Redis, Elasticsearch, Apache Kafka"/>
+
+![Debezium](https://img.shields.io/badge/Debezium%20CDC-FF6600?style=flat&logo=debezium&logoColor=white)
 
 **DevOps & Tools**
 
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Swagger](https://img.shields.io/badge/Swagger%2FOpenAPI-85EA2D?style=flat-square&logo=swagger&logoColor=black)
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,terraform,githubactions,aws,git" alt="Docker, Kubernetes, Terraform, GitHub Actions, AWS, Git"/>
+
+![Swagger](https://img.shields.io/badge/Swagger%2FOpenAPI-85EA2D?style=flat&logo=swagger&logoColor=black)
 
 **Testing**
 
-![JUnit 5](https://img.shields.io/badge/JUnit%205-25A162?style=flat-square&logo=junit5&logoColor=white)
-![Mockito](https://img.shields.io/badge/Mockito-78A641?style=flat-square)
-![Testcontainers](https://img.shields.io/badge/Testcontainers-9B1C7A?style=flat-square&logo=testcontainers&logoColor=white)
+![JUnit 5](https://img.shields.io/badge/JUnit%205-25A162?style=flat&logo=junit5&logoColor=white)
+![Mockito](https://img.shields.io/badge/Mockito-78A641?style=flat)
+![Testcontainers](https://img.shields.io/badge/Testcontainers-9B1C7A?style=flat&logo=testcontainers&logoColor=white)
 
 ---
 
