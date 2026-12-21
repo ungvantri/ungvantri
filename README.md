@@ -7,7 +7,7 @@
 *Building reliable, scalable and maintainable applications.*
 
 <p>
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=java,spring,kafka,redis,aws" alt="Java, Spring Boot, Kafka, Redis, AWS"/>
+  <img src="https://skillicons.dev/icons?i=java,spring,kafka,redis,aws" alt="Java, Spring Boot, Kafka, Redis, AWS"/>
 </p>
 
 <p>
@@ -33,11 +33,18 @@ I'm a **Software Engineering student at HCMC University of Technology and Engine
 
 **Languages**
 
-<img src="https://skillicons.dev/icons?i=java,js,ts" alt="Java, JavaScript, TypeScript"/> <img src="icons/sql.svg" width="48" alt="SQL" title="SQL"/>
+<img src="https://skillicons.dev/icons?i=java,js,ts" alt="Java, JavaScript, TypeScript"/>
+
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white)
 
 **Backend**
 
-<img src="https://skillicons.dev/icons?i=spring,hibernate" alt="Spring Boot, Hibernate"/> <img src="icons/spring-security.svg" width="48" alt="Spring Security" title="Spring Security"/> <img src="icons/spring-data-jpa.svg" width="48" alt="Spring Data JPA" title="Spring Data JPA"/> <img src="icons/jakarta.svg" width="48" alt="Jakarta Servlet/JSP" title="Jakarta Servlet/JSP"/> <img src="icons/websocket.svg" width="48" alt="WebSocket/STOMP" title="WebSocket/STOMP"/>
+<img src="https://skillicons.dev/icons?i=spring,hibernate" alt="Spring, Hibernate"/>
+
+![Spring Security](https://img.shields.io/badge/Spring%20Security-6DB33F?style=flat&logo=springsecurity&logoColor=white)
+![Spring Data JPA](https://img.shields.io/badge/Spring%20Data%20JPA-6DB33F?style=flat&logo=spring&logoColor=white)
+![Jakarta EE](https://img.shields.io/badge/Jakarta%20Servlet%2FJSP-F89820?style=flat&logo=jakartaee&logoColor=white)
+![WebSocket](https://img.shields.io/badge/WebSocket%2FSTOMP-010101?style=flat&logo=socketdotio&logoColor=white)
 
 **Frontend**
 
@@ -45,15 +52,21 @@ I'm a **Software Engineering student at HCMC University of Technology and Engine
 
 **Databases & Messaging**
 
-<img src="https://skillicons.dev/icons?i=mysql,redis,elasticsearch,kafka" alt="MySQL, Redis, Elasticsearch, Kafka"/> <img src="icons/debezium.svg" width="48" alt="Debezium CDC" title="Debezium CDC"/>
+<img src="https://skillicons.dev/icons?i=mysql,redis,elasticsearch,kafka" alt="MySQL, Redis, Elasticsearch, Apache Kafka"/>
+
+![Debezium](https://img.shields.io/badge/Debezium%20CDC-FF6600?style=flat&logo=debezium&logoColor=white)
 
 **DevOps & Tools**
 
-<img src="https://skillicons.dev/icons?i=docker,kubernetes,terraform,githubactions,aws,git" alt="Docker, Kubernetes, Terraform, GitHub Actions, AWS, Git"/> <img src="icons/swagger.svg" width="48" alt="Swagger/OpenAPI" title="Swagger/OpenAPI"/>
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,terraform,githubactions,aws,git" alt="Docker, Kubernetes, Terraform, GitHub Actions, AWS, Git"/>
+
+![Swagger](https://img.shields.io/badge/Swagger%2FOpenAPI-85EA2D?style=flat&logo=swagger&logoColor=black)
 
 **Testing**
 
-<img src="icons/junit5.svg" width="48" alt="JUnit 5" title="JUnit 5"/> <img src="icons/mockito.svg" width="48" alt="Mockito" title="Mockito"/> <img src="icons/testcontainers.svg" width="48" alt="Testcontainers" title="Testcontainers"/>
+![JUnit 5](https://img.shields.io/badge/JUnit%205-25A162?style=flat&logo=junit5&logoColor=white)
+![Mockito](https://img.shields.io/badge/Mockito-78A641?style=flat)
+![Testcontainers](https://img.shields.io/badge/Testcontainers-9B1C7A?style=flat&logo=testcontainers&logoColor=white)
 
 ---
 
