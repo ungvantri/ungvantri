@@ -10,10 +10,6 @@
   <img src="https://skillicons.dev/icons?i=java,spring,kafka,redis,aws" alt="Java, Spring Boot, Kafka, Redis, AWS"/>
 </p>
 
-<p>
-  <a href="mailto:ungvantri91@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" alt="Email: ungvantri91@gmail.com" title="ungvantri91@gmail.com"/></a>
-</p>
-
 <p>📍 Ho Chi Minh City, Vietnam</p>
 
 </div>
@@ -33,11 +29,11 @@ I'm a **Software Engineering student at HCMC University of Technology and Engine
 
 **Languages**
 
-<img src="https://skillicons.dev/icons?i=java,js,ts" alt="Java, JavaScript, TypeScript"/> <img src="icons/sql.svg" width="48" alt="SQL" title="SQL"/>
+<img src="https://skillicons.dev/icons?i=java,js,ts" alt="Java, JavaScript, TypeScript"/>
 
 **Backend**
 
-<img src="https://skillicons.dev/icons?i=spring,hibernate" alt="Spring, Hibernate"/> <img src="icons/spring-security.svg" width="48" alt="Spring Security" title="Spring Security"/> <img src="icons/spring-data-jpa.svg" width="48" alt="Spring Data JPA" title="Spring Data JPA"/> <img src="icons/jakarta.svg" width="48" alt="Jakarta Servlet/JSP" title="Jakarta Servlet/JSP"/> <img src="icons/websocket.svg" width="48" alt="WebSocket/STOMP" title="WebSocket/STOMP"/>
+<img src="https://skillicons.dev/icons?i=spring,hibernate" alt="Spring, Hibernate"/> <img src="icons/spring-security.svg" width="48" alt="Spring Security" title="Spring Security"/> <img src="icons/jakarta.svg" width="48" alt="Jakarta Servlet/JSP" title="Jakarta Servlet/JSP"/> <img src="icons/websocket.svg" width="48" alt="WebSocket/STOMP" title="WebSocket/STOMP"/>
 
 **Frontend**
 
