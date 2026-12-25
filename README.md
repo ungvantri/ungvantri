@@ -2,13 +2,7 @@
 
 # 👋 Hi, I'm Trí — Ung Văn Trí
 
-### Software Engineering
-
-*Building reliable, scalable and maintainable applications.*
-
-<p>
-  <img src="https://skillicons.dev/icons?i=java,spring,kafka,redis,aws" alt="Java, Spring Boot, Kafka, Redis, AWS"/>
-</p>
+### Software Engineering Student
 
 <p>📍 Ho Chi Minh City, Vietnam</p>
 
@@ -18,7 +12,7 @@
 
 ## 🧑‍💻 About Me
 
-I'm a **Software Engineering student at HCMC University of Technology and Engineering (HCMUTE)** with a strong foundation in **Java and backend development**. I enjoy designing systems that stay correct and are easy to maintain.
+I'm a **Software Engineering student at HCMC University of Technology and Engineering (HCMUTE)** with a strong foundation in **Java and backend development**.
 
 - 🔭 **Focus:** backend architecture, database management, system design, software testing
 - 🎯 **Goal:** join a professional engineering team, sharpen my problem-solving skills and grow as a Software Engineer
@@ -29,7 +23,7 @@ I'm a **Software Engineering student at HCMC University of Technology and Engine
 
 **Languages**
 
-<img src="https://skillicons.dev/icons?i=java,js,ts" alt="Java, JavaScript, TypeScript"/>
+<img src="https://skillicons.dev/icons?i=java,cpp,py,js,ts" alt="Java, C++, Python, JavaScript, TypeScript"/>
 
 **Backend**
 
@@ -37,15 +31,15 @@ I'm a **Software Engineering student at HCMC University of Technology and Engine
 
 **Frontend**
 
-<img src="https://skillicons.dev/icons?i=html,css,react" alt="HTML5, CSS3, React"/>
+<img src="https://skillicons.dev/icons?i=html,css,tailwind,react" alt="HTML5, CSS3, Tailwind CSS, React"/> <img src="icons/shadcn.svg" width="48" alt="shadcn/ui" title="shadcn/ui"/> <img src="icons/antdesign.svg" width="48" alt="Ant Design" title="Ant Design"/>
 
 **Databases & Messaging**
 
-<img src="https://skillicons.dev/icons?i=mysql,redis,elasticsearch,kafka" alt="MySQL, Redis, Elasticsearch, Apache Kafka"/> <img src="icons/debezium.svg" width="48" alt="Debezium CDC" title="Debezium CDC"/>
+<img src="https://skillicons.dev/icons?i=mysql" alt="MySQL"/> <img src="icons/sqlserver.svg" width="48" alt="SQL Server" title="SQL Server"/> <img src="https://skillicons.dev/icons?i=redis,elasticsearch,kafka" alt="Redis, Elasticsearch, Apache Kafka"/> <img src="icons/debezium.svg" width="48" alt="Debezium CDC" title="Debezium CDC"/>
 
 **DevOps & Tools**
 
-<img src="https://skillicons.dev/icons?i=docker,kubernetes,terraform,githubactions,aws,git" alt="Docker, Kubernetes, Terraform, GitHub Actions, AWS, Git"/> <img src="icons/swagger.svg" width="48" alt="Swagger/OpenAPI" title="Swagger/OpenAPI"/>
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,terraform,githubactions,aws,git,github,postman,vscode,idea,figma" alt="Docker, Kubernetes, Terraform, GitHub Actions, AWS, Git, GitHub, Postman, VS Code, IntelliJ IDEA, Figma"/> <img src="icons/swagger.svg" width="48" alt="Swagger/OpenAPI" title="Swagger/OpenAPI"/>
 
 **Testing**
 
